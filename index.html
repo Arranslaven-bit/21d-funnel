@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21D | Fully Digital Full Mouth Implants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================
+       BRAND TOKENS
+    ============================ */
+    :root {
+      --purple-primary:    #9453c8;
+      --purple-dark:       #270f3a;
+      --purple-mid:        #362246;
+      --purple-light:      #f4eff9;
+      --purple-lighter:    #e0d8e7;
+      --purple-subtle:     #efede7;
+      --neutral-100:       #ffffff;
+      --neutral-500:       #877398;
+      --neutral-600:       #564266;
+      --text-dark:         #270f3a;
+      --text-body:         #362246;
+      --text-muted:        #564266;
+      --bg-page:           #ffffff;
+      --bg-light:          #f4eff9;
+      --bg-section:        #efede7;
+      --border-light:      #e0d8e7;
+      --shadow-sm:         0 2px 12px rgba(20,20,43,0.08);
+      --shadow-md:         0 4px 24px rgba(148,83,200,0.12);
+      --shadow-lg:         0 8px 48px rgba(148,83,200,0.18);
+      --radius-btn:        80px;
+      --radius-card:       16px;
+    }
+
+    /* ============================
+       RESET & BASE
+    ============================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text-dark);
+      background: var(--bg-page);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ============================
+       ANNOUNCEMENT BAR
+    ============================ */
+    .announcement-bar {
+      background: var(--purple-dark);
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+    .announcement-bar span {
+      color: #c8a4e8;
+      font-weight: 700;
+    }
+    .announcement-bar .sep {
+      color: var(--purple-primary);
+      margin: 0 12px;
+    }
+
+    /* ============================
+       NAV
+    ============================ */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 2px 12px rgba(39,15,58,0.06);
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo img {
+      height: 44px;
+      width: auto;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--purple-primary);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: lowercase;
+      padding: 14px 28px;
+      border-radius: var(--radius-btn);
+      border: none;
+      cursor: pointer;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 16px rgba(148,83,200,0.25);
+    }
+    .btn-primary:hover {
+      background: var(--purple-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(148,83,200,0.35);
+    }
+    .btn-primary.large {
+      font-size: 18px;
+      padding: 20px 44px;
+    }
+    .btn-primary.xlarge {
+      font-size: 19px;
+      padding: 22px 52px;
+    }
+
+    /* ============================
+       HERO
+    ============================ */
+    .hero {
+      background: linear-gradient(160deg, var(--purple-dark) 0%, #3a1060 55%, #1e0830 100%);
+      color: #fff;
+      padding: 80px 24px 72px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 60% 20%, rgba(148,83,200,0.3) 0%, transparent 60%),
+                  radial-gradient(ellipse at 20% 80%, rgba(148,83,200,0.15) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      background: rgba(148,83,200,0.3);
+      border: 1px solid rgba(200,164,232,0.4);
+      color: #c8a4e8;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 6px 18px;
+      border-radius: 40px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(32px, 5.5vw, 58px);
+      font-weight: 800;
+      line-height: 1.12;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: #c8a4e8;
+    }
+    .hero-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(16px, 2.2vw, 20px);
+      font-weight: 400;
+      color: rgba(255,255,255,0.82);
+      max-width: 640px;
+      margin: 0 auto 36px;
+      line-height: 1.6;
+    }
+
+    /* VIDEO PLACEHOLDER */
+    .video-wrap {
+      max-width: 720px;
+      margin: 0 auto 36px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 16px 56px rgba(0,0,0,0.55);
+      border: 2px solid rgba(148,83,200,0.35);
+    }
+    .video-placeholder {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background: #0e0520;
+      cursor: pointer;
+    }
+    .video-placeholder-inner {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+    .play-btn {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--purple-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 0 rgba(148,83,200,0.5);
+      animation: pulse-ring 2s ease-out infinite;
+      transition: transform 0.2s;
+    }
+    .play-btn:hover { transform: scale(1.08); }
+    .play-btn svg {
+      width: 28px;
+      height: 28px;
+      fill: #fff;
+      margin-left: 4px;
+    }
+    @keyframes pulse-ring {
+      0%   { box-shadow: 0 0 0 0 rgba(148,83,200,0.5); }
+      70%  { box-shadow: 0 0 0 22px rgba(148,83,200,0); }
+      100% { box-shadow: 0 0 0 0 rgba(148,83,200,0); }
+    }
+    .video-label {
+      color: rgba(255,255,255,0.7);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    .hero-cta {
+      margin-top: 4px;
+    }
+    .hero-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    /* ============================
+       CREDIBILITY BAR
+    ============================ */
+    .credibility-bar {
+      background: var(--purple-dark);
+      padding: 32px 24px;
+    }
+    .cred-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    .cred-item {
+      text-align: center;
+      color: #fff;
+    }
+    .cred-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 800;
+      color: #c8a4e8;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .cred-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .cred-divider {
+      width: 1px;
+      height: 40px;
+      background: rgba(200,164,232,0.2);
+    }
+
+    /* ============================
+       SECTION DEFAULTS
+    ============================ */
+    .section {
+      padding: 88px 24px;
+    }
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .section-label {
+      display: inline-block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--purple-primary);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 3.8vw, 42px);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+    .section-title em {
+      font-style: normal;
+      color: var(--purple-primary);
+    }
+    .section-sub {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 580px;
+      line-height: 1.65;
+    }
+    .text-center { text-align: center; }
+    .text-center .section-sub { margin: 0 auto; }
+
+    /* ============================
+       PAIN AGITATION
+    ============================ */
+    .pain-section {
+      background: var(--bg-light);
+    }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .pain-card {
+      background: #fff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s, box-shadow 0.25s;
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    .pain-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.25s;
+    }
+    .pain-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .pain-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--bg-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .pain-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--purple-primary);
+    }
+    .pain-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+    .pain-text {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ============================
+       SOLUTION SECTION
+    ============================ */
+    .solution-section {
+      background: #fff;
+    }
+    .solution-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      margin-top: 0;
+    }
+    .solution-img-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .solution-img-wrap img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+    }
+    .solution-content .section-title {
+      margin-top: 0;
+    }
+    .solution-list {
+      list-style: none;
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .solution-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 16px;
+      color: var(--text-body);
+      line-height: 1.6;
+      opacity: 0;
+      transform: translateX(-16px);
+    }
+    .solution-list li.visible {
+      opacity: 1;
+      transform: translateX(0);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .check-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--bg-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .check-icon svg {
+      width: 13px;
+      height: 13px;
+      stroke: var(--purple-primary);
+      stroke-width: 2.5;
+    }
+
+    /* ============================
+       BENEFITS ROWS
+    ============================ */
+    .benefits-section {
+      background: var(--bg-section);
+    }
+    .benefits-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 48px;
+    }
+    .benefit-row {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 24px 32px;
+      background: #fff;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      transition: transform 0.22s, box-shadow 0.22s;
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    .benefit-row.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.22s;
+    }
+    .benefit-row:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .benefit-num {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--purple-primary);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .benefit-text strong {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      display: block;
+      margin-bottom: 3px;
+    }
+    .benefit-text span {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* ============================
+       TESTIMONIALS
+    ============================ */
+    .testimonials-section {
+      background: #fff;
+    }
+    .tp-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: 40px;
+      padding: 8px 18px;
+      margin-bottom: 16px;
+    }
+    .tp-badge svg { width: 18px; height: 18px; }
+    .tp-badge span {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .testi-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s, box-shadow 0.25s;
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    .testi-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.25s;
+    }
+    .testi-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .testi-stars {
+      display: flex;
+      gap: 3px;
+    }
+    .testi-stars svg {
+      width: 18px;
+      height: 18px;
+      fill: #9453c8;
+    }
+    .testi-quote {
+      font-size: 15px;
+      color: var(--text-body);
+      line-height: 1.72;
+      font-style: italic;
+      flex: 1;
+    }
+    .testi-author {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .testi-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+    .testi-date {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .testi-outcome {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      background: rgba(148,83,200,0.08);
+      border: 1px solid rgba(148,83,200,0.15);
+      border-radius: 40px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--purple-primary);
+    }
+
+    /* ============================
+       AUTHORITY SECTION
+    ============================ */
+    .authority-section {
+      background: var(--purple-dark);
+      color: #fff;
+    }
+    .authority-layout {
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .authority-img-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 16px 56px rgba(0,0,0,0.5);
+      border: 2px solid rgba(200,164,232,0.2);
+    }
+    .authority-img-wrap img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .authority-content .section-label {
+      color: #c8a4e8;
+    }
+    .authority-content .section-title {
+      color: #fff;
+    }
+    .authority-content .section-sub {
+      color: rgba(255,255,255,0.75);
+      max-width: 100%;
+    }
+    .authority-content p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.75;
+      margin-top: 20px;
+    }
+    .credential-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .credential-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(148,83,200,0.2);
+      border: 1px solid rgba(200,164,232,0.25);
+      border-radius: 40px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #c8a4e8;
+    }
+    .credential-badge svg {
+      width: 14px;
+      height: 14px;
+      stroke: #c8a4e8;
+    }
+    .sunday-times-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 28px;
+    }
+    .sunday-times-badge img {
+      height: 40px;
+      width: auto;
+    }
+    .sunday-times-text {
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.5;
+    }
+    .sunday-times-text strong {
+      display: block;
+      color: #c8a4e8;
+      font-size: 15px;
+    }
+
+    /* ============================
+       FINAL CTA
+    ============================ */
+    .final-cta-section {
+      background: var(--bg-light);
+      padding: 96px 24px;
+    }
+    .final-cta-card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border-light);
+      border-radius: 24px;
+      padding: 64px 56px;
+      text-align: center;
+      box-shadow: 0 16px 56px rgba(148,83,200,0.12);
+    }
+    .final-cta-card .section-title {
+      font-size: clamp(26px, 3.5vw, 38px);
+      margin-bottom: 16px;
+    }
+    .final-cta-card .section-sub {
+      max-width: 480px;
+      margin: 0 auto 36px;
+    }
+    .steps-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 0;
+      margin-top: 40px;
+    }
+    .step-item {
+      flex: 1;
+      text-align: center;
+      padding: 0 12px;
+      position: relative;
+    }
+    .step-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      top: 20px;
+      right: -4px;
+      width: 8px;
+      height: 2px;
+      background: var(--purple-lighter);
+    }
+    .step-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--purple-primary);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px;
+    }
+    .step-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.4;
+    }
+    .step-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .scarcity-line {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .scarcity-line strong {
+      color: #dc2b2b;
+    }
+
+    /* ============================
+       FOOTER
+    ============================ */
+    footer {
+      background: var(--purple-dark);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    footer a {
+      color: rgba(200,164,232,0.7);
+      text-decoration: underline;
+    }
+
+    /* ============================
+       PATIENT OUTCOMES BAR
+    ============================ */
+    .outcomes-bar {
+      background: var(--purple-dark);
+      padding: 40px 24px;
+      overflow: hidden;
+    }
+    .outcomes-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .outcomes-title {
+      text-align: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(200,164,232,0.7);
+      margin-bottom: 24px;
+    }
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+    }
+    .outcome-chip {
+      background: rgba(148,83,200,0.2);
+      border: 1px solid rgba(200,164,232,0.2);
+      border-radius: 40px;
+      padding: 10px 16px;
+      text-align: center;
+    }
+    .outcome-chip .patient-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .outcome-chip .patient-result {
+      font-size: 12px;
+      color: rgba(200,164,232,0.85);
+      margin-top: 2px;
+    }
+
+    /* ============================
+       RESPONSIVE
+    ============================ */
+    @media (max-width: 768px) {
+      .cred-divider { display: none; }
+      .solution-layout { grid-template-columns: 1fr; gap: 36px; }
+      .solution-img-wrap { display: none; }
+      .authority-layout { grid-template-columns: 1fr; gap: 36px; }
+      .authority-img-wrap { display: none; }
+      .final-cta-card { padding: 40px 24px; }
+      .steps-row { flex-direction: column; align-items: center; gap: 20px; }
+      .step-item::after { display: none; }
+      .outcomes-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .hero { padding: 56px 16px 56px; }
+      .section { padding: 64px 16px; }
+      .btn-primary.xlarge { font-size: 16px; padding: 18px 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    Now Accepting New Patients -- <span>Limited Consultation Slots Available</span>
+    <span class="sep">|</span>
+    Free Clinical Assessments Available Across the UK
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="https://www.21d.co.uk/" class="nav-logo" target="_blank" rel="noopener">
+        <img
+          src="https://cdn.prod.website-files.com/66e58cb65ca7df3f8c907dda/66f529fb5e443c041d1c4143_21D%20-%20Full%20Mouth%20Dental%20Implants.png"
+          alt="21D Full Mouth Dental Implants"
+        />
+      </a>
+      <a href="#book" class="btn-primary">book free consultation</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Fully Digital Full Mouth Implants</div>
+      <h1>
+        Tired of Hiding Your Smile Because<br />
+        <em>Missing Teeth Are Running Your Life?</em>
+      </h1>
+      <p class="hero-sub">
+        Watch this short video to discover how 21D's fully digital implant solution
+        restores your confidence, your ability to eat properly, and your quality of
+        life. One surgical visit. Clinics across the UK.
+      </p>
+
+      <!-- VIDEO PLACEHOLDER -->
+      <div class="video-wrap">
+        <div class="video-placeholder">
+          <div class="video-placeholder-inner">
+            <div class="play-btn">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <p class="video-label">Watch This Short Video First</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#book" class="btn-primary xlarge">book your free consultation</a>
+        <p class="hero-note">Free clinical assessment. No obligation. Clinics nationwide.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDIBILITY BAR -->
+  <div class="credibility-bar">
+    <div class="cred-inner">
+      <div class="cred-item">
+        <div class="cred-number">4.9</div>
+        <div class="cred-label">Trustpilot Rating</div>
+      </div>
+      <div class="cred-divider"></div>
+      <div class="cred-item">
+        <div class="cred-number">1,536+</div>
+        <div class="cred-label">Verified Reviews</div>
+      </div>
+      <div class="cred-divider"></div>
+      <div class="cred-item">
+        <div class="cred-number">11</div>
+        <div class="cred-label">UK Clinic Locations</div>
+      </div>
+      <div class="cred-divider"></div>
+      <div class="cred-item">
+        <div class="cred-number">24th</div>
+        <div class="cred-label">Sunday Times Top 100</div>
+      </div>
+      <div class="cred-divider"></div>
+      <div class="cred-item">
+        <div class="cred-number">GDC</div>
+        <div class="cred-label">Registered Clinicians</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIN AGITATION -->
+  <section class="section pain-section">
+    <div class="section-inner">
+      <div class="text-center">
+        <span class="section-label">Sound familiar?</span>
+        <h2 class="section-title">You Deserve Better Than <em>Just Living With It</em></h2>
+        <p class="section-sub">
+          Missing teeth and ill-fitting dentures affect far more than your mouth.
+          Here is what patients tell us before they come to 21D.
+        </p>
+      </div>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+          </div>
+          <h3 class="pain-title">Avoiding food you love</h3>
+          <p class="pain-text">
+            Eating out becomes an ordeal. You mentally scan every menu for what
+            you can chew without embarrassment or discomfort.
+          </p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="pain-title">Confidence disappearing</h3>
+          <p class="pain-text">
+            You stop smiling in photos. You cover your mouth when you laugh.
+            You feel like everyone notices, and it affects how you carry yourself.
+          </p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3z"/><path d="M12 17v4"/><path d="M8 21h8"/>
+            </svg>
+          </div>
+          <h3 class="pain-title">Gum disease and bone loss</h3>
+          <p class="pain-text">
+            Periodontal disease and bone deterioration create a cycle that
+            only gets harder to break the longer you wait.
+          </p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="pain-title">Dentures that let you down</h3>
+          <p class="pain-text">
+            Loose-fitting dentures that slip, click, or need constant adhesive
+            are not a solution. They are a daily reminder of the problem.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="section solution-section">
+    <div class="section-inner">
+      <div class="solution-layout">
+        <div class="solution-img-wrap">
+          <img
+            src="https://cdn.prod.website-files.com/66e58cb65ca7df3f8c907dda/66fac3c69bc71eab2d70ead4_full%20mouth%20dental%20implants.webp"
+            alt="21D full mouth dental implants"
+            loading="lazy"
+          />
+        </div>
+        <div class="solution-content">
+          <span class="section-label">The 21D approach</span>
+          <h2 class="section-title">Fully Digital. One Visit. <em>Life-Changing Results.</em></h2>
+          <p class="section-sub">
+            21D specialises in full mouth dental implants only. That focus means every
+            clinician, every process, and every piece of technology is built around
+            giving you permanent teeth that work, look, and feel like your own.
+          </p>
+          <ul class="solution-list">
+            <li>
+              <span class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span>Advanced 3D mapping and CBCT scanning for a fully guided surgical plan</span>
+            </li>
+            <li>
+              <span class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span>Custom-milled long-term prosthetics designed to fit your jaw precisely</span>
+            </li>
+            <li>
+              <span class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span>One surgical visit in most cases: walk in without permanent teeth, walk out with them</span>
+            </li>
+            <li>
+              <span class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span>Suitable even if you have gum disease, periodontal disease, or significant bone loss</span>
+            </li>
+            <li>
+              <span class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span>Finance available from just £250 per month, with a soft credit check only</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section benefits-section">
+    <div class="section-inner">
+      <div class="text-center">
+        <span class="section-label">What changes</span>
+        <h2 class="section-title">The Benefits Our Patients <em>Talk About Most</em></h2>
+        <p class="section-sub">
+          These are not features on a brochure. These are the words patients use
+          when they describe life after 21D.
+        </p>
+      </div>
+      <div class="benefits-grid" style="margin-top: 40px;">
+        <div class="benefit-row">
+          <div class="benefit-num">1</div>
+          <div class="benefit-text">
+            <strong>Eat whatever you want, again</strong>
+            <span>Steak, apples, crunchy bread. Food becomes enjoyment rather than anxiety.</span>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">2</div>
+          <div class="benefit-text">
+            <strong>Smile without a second thought</strong>
+            <span>Patients tell us they forgot what it felt like to laugh freely. Now they remember.</span>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">3</div>
+          <div class="benefit-text">
+            <strong>No more periodontal disease</strong>
+            <span>Implants eliminate the source. Gum disease and bone loss stop progressing.</span>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">4</div>
+          <div class="benefit-text">
+            <strong>Permanent: not removable, not temporary</strong>
+            <span>No adhesives, no overnight soaking, no embarrassing moments. They are your teeth.</span>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">5</div>
+          <div class="benefit-text">
+            <strong>Improved facial structure</strong>
+            <span>Bone preservation restores the natural contours of your face over time.</span>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">6</div>
+          <div class="benefit-text">
+            <strong>GDC-registered clinicians, CQC-regulated care</strong>
+            <span>Every clinician and every clinic operates to the highest regulated standards in the UK.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATIENT OUTCOMES -->
+  <div class="outcomes-bar">
+    <div class="outcomes-inner">
+      <div class="outcomes-title">Real patients, real outcomes</div>
+      <div class="outcomes-grid">
+        <div class="outcome-chip">
+          <div class="patient-name">Paul W, 55</div>
+          <div class="patient-result">Eating Better, Improved Face Structure</div>
+        </div>
+        <div class="outcome-chip">
+          <div class="patient-name">Anne F, 65</div>
+          <div class="patient-result">Improved Confidence, No More Dentists</div>
+        </div>
+        <div class="outcome-chip">
+          <div class="patient-name">Lisa S, 52</div>
+          <div class="patient-result">No More Periodontal Disease</div>
+        </div>
+        <div class="outcome-chip">
+          <div class="patient-name">Kathryn G, 62</div>
+          <div class="patient-result">Improved Confidence, No More Discomfort</div>
+        </div>
+        <div class="outcome-chip">
+          <div class="patient-name">Sara H, 52</div>
+          <div class="patient-result">No More Gum Disease, No More Dentures</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="section-inner">
+      <div class="text-center">
+        <a href="https://uk.trustpilot.com/review/21d.co.uk" target="_blank" rel="noopener" class="tp-badge">
+          <svg viewBox="0 0 24 24" fill="none">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#9453c8"/>
+          </svg>
+          <span>4.9 on Trustpilot, 1,536 reviews</span>
+        </a>
+        <h2 class="section-title">What Our Patients <em>Are Saying</em></h2>
+        <p class="section-sub">
+          Every testimonial is an individual experience. Results vary based on clinical circumstances.
+          These are real words from real patients.
+        </p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testi-quote">
+            "After research for over 1 year I started my journey with 21D. My whole journey was a wow from the start. The staff at 21D are all amazing, kind, caring people and any questions along the way were answered straight away. 21D has changed my life and I can now eat properly and I also have a beautiful smile. I would 100% recommend anyone looking for implants to contact 21D. You will not regret making the call."
+          </p>
+          <div class="testi-author">
+            <span class="testi-name">Dawn W.</span>
+            <span class="testi-date">June 2025</span>
+          </div>
+          <span class="testi-outcome">Life-changing results</span>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testi-quote">
+            "I've just completed my journey with 21D and from the very beginning they have been exceptional. I was extremely nervous and scared but they were able to put my mind at rest. Nothing has been too much trouble. Any questions I had, someone was available to answer evenings and weekends. I've honestly never felt more looked after. They are experts at what they do whilst being caring and supportive."
+          </p>
+          <div class="testi-author">
+            <span class="testi-name">Rebecca W.</span>
+            <span class="testi-date">April 2025</span>
+          </div>
+          <span class="testi-outcome">Never felt more looked after</span>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testi-quote">
+            "21D are an amazing company with incredible staff and a life-changing solution to dental problems. The team are genuinely caring and compassionate people with your well-being as a core focus. The solution is groundbreaking, offering state-of-the-art dental care with the highest standards of patient care. I would not hesitate to recommend them."
+          </p>
+          <div class="testi-author">
+            <span class="testi-name">Marie H.</span>
+            <span class="testi-date">May 2025</span>
+          </div>
+          <span class="testi-outcome">Groundbreaking solution</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORITY -->
+  <section class="section authority-section">
+    <div class="section-inner">
+      <div class="authority-layout">
+        <div class="authority-img-wrap">
+          <img
+            src="https://cdn.prod.website-files.com/66e58cb65ca7df3f8c907dda/68c2f8ca7f7c5231e64f4422_new1shawtting.png"
+            alt="21D clinical team"
+            loading="lazy"
+          />
+        </div>
+        <div class="authority-content">
+          <span class="section-label">The team behind 21D</span>
+          <h2 class="section-title">Built by Clinicians Who Believe in Getting It Right</h2>
+          <p class="section-sub">
+            21D was founded with one focus: full mouth dental implants, done properly.
+            Not a generalist practice offering everything. A specialist network built
+            around doing one thing better than anyone else.
+          </p>
+          <p>
+            Our clinical team includes GDC-registered implant surgeons across 11 UK locations.
+            Each clinician is supported by empathetic nurses, diligent patient coordinators,
+            and skilled prosthetists. Many of our patient journey managers have been through
+            the 21D process themselves: they are not just guiding you, they understand exactly
+            what you are going through.
+          </p>
+          <p>
+            From your free clinical assessment through to your final prosthetics fitting,
+            you will have direct access to your care team, including evenings and weekends.
+            Because the question you have at 9pm on a Thursday deserves an answer.
+          </p>
+          <div class="credential-badges">
+            <div class="credential-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              GDC Registered
+            </div>
+            <div class="credential-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              CQC Regulated
+            </div>
+            <div class="credential-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              11 UK Clinics
+            </div>
+            <div class="credential-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9 Trustpilot
+            </div>
+          </div>
+          <div class="sunday-times-badge">
+            <img
+              src="https://cdn.prod.website-files.com/66e58cb65ca7df3f8c907dda/6883ac9ad46c05e71b96cf5b_2025%20ST_HUNDRED_LOGO_HOIZ_1x1_RGB%20(1)-01%20(2)-min.png"
+              alt="Sunday Times Top 100"
+              loading="lazy"
+            />
+            <div class="sunday-times-text">
+              <strong>24th in the Sunday Times Top 100</strong>
+              Fastest Growing Companies in the UK, for the second consecutive year.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta-section" id="book">
+    <div class="final-cta-card">
+      <span class="section-label">Ready to start?</span>
+      <h2 class="section-title">Your Smile Deserves <em>More Than Waiting</em></h2>
+      <p class="section-sub">
+        A free clinical assessment with 21D costs you nothing. It could change everything.
+        Spots fill quickly across our UK clinics, particularly for initial consultations.
+      </p>
+      <a href="https://www.21d.co.uk/" target="_blank" rel="noopener" class="btn-primary xlarge">book your free consultation</a>
+      <p class="scarcity-line"><strong>Limited slots available.</strong> Secure yours before they go.</p>
+
+      <div class="steps-row">
+        <div class="step-item">
+          <div class="step-circle">1</div>
+          <div class="step-label">Free Clinical Assessment</div>
+          <div class="step-sub">No commitment. 1 hour.</div>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">2</div>
+          <div class="step-label">Personalised Plan</div>
+          <div class="step-sub">3D scan and custom solution.</div>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">3</div>
+          <div class="step-label">One Surgical Visit</div>
+          <div class="step-sub">Walk out with your new teeth.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      21D: Full Mouth Dental Implants. Clinics in Warrington, Bristol, Bromsgrove, Carlisle, Leeds,
+      Luton, Lutterworth, Colchester, Darlington, Guildford and more.
+    </p>
+    <p style="margin-top: 8px;">
+      GDC Registered &middot; CQC Regulated &middot;
+      <a href="https://www.21d.co.uk/privacy-policy" target="_blank">Privacy Policy</a> &middot;
+      <a href="https://www.21d.co.uk/terms-and-conditions" target="_blank">Terms</a>
+    </p>
+    <p style="margin-top: 8px; font-size: 12px; opacity: 0.6;">
+      All testimonials are individual experiences and may vary based on clinical circumstances.
+      Finance is subject to eligibility and approval. Minimum deposit of £2,000 required.
+    </p>
+  </footer>
+
+  <!-- INTERSECTION OBSERVER ANIMATIONS -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, (entry.target.dataset.delay || 0) * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    // Stagger pain cards
+    document.querySelectorAll('.pain-card').forEach((el, i) => {
+      el.dataset.delay = i;
+      observer.observe(el);
+    });
+    // Stagger solution list items
+    document.querySelectorAll('.solution-list li').forEach((el, i) => {
+      el.dataset.delay = i;
+      observer.observe(el);
+    });
+    // Stagger benefit rows
+    document.querySelectorAll('.benefit-row').forEach((el, i) => {
+      el.dataset.delay = i;
+      observer.observe(el);
+    });
+    // Stagger testimonial cards
+    document.querySelectorAll('.testi-card').forEach((el, i) => {
+      el.dataset.delay = i;
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
